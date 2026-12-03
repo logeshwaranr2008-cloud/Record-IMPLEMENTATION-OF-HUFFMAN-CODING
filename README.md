@@ -87,7 +87,7 @@ for char, code in huffman_codes.items():
 
 ## Output:
 
-<img width="287" height="290" alt="image" src="https://github.com/user-attachments/assets/b73330a9-91c3-42d2-a7b4-7ad0ff0bbd59" />
+<img width="305" height="307" alt="image" src="https://github.com/user-attachments/assets/60e60c29-ef6c-4137-90fd-e4e45a0fd3c3" />
 
 ### Print the characters and its huffmancode:
 
